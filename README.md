@@ -6,6 +6,7 @@
 * **Ngôn ngữ lập trình:** Python 3.
 
 ## 2. Chuẩn bị tập dữ liệu (Dataset)
+Link tải: https://drive.google.com/file/d/17N5sMwhrOx7im6AscW-o1DTFMPSr9x_T/view?usp=sharing
 Đoạn mã yêu cầu tải lên 14 tệp dữ liệu có định dạng `.csv` thuộc bộ dữ liệu phát hiện xâm nhập mạng. Cần lưu trữ sẵn các tệp này trên thiết bị nội bộ:
 1. `Bot.csv`
 2. `Brute Force -Web.csv`
